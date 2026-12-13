@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+type: dataset
+title: "NikonZ-AF-Samples"
+message: "This citation describes the curated collection and viewer. The original NEF photographs are from raw.pixls.us and retain their CC0 dedication. Refer to manifest.csv for individual sources."
+authors:
+  - name: "cssn12333"
+date-released: "2026-12-13"
+url: "https://github.com/cssn12333/NikonZ-AF-Samples"

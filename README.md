@@ -1,5 +1,7 @@
 # Nikon Z5II · 11 份 NEF 对焦点测试集
 
+**按内容复用**　[11 份原片与缩略图 · CC0](LICENSE)　·　[校验与查看器代码 · MIT](LICENSES/MIT.txt)　·　[原创说明与清单编排 · CC BY 4.0](LICENSES/CC-BY-4.0.txt)　·　[引用信息](CITATION.cff)
+
 用同一张照片检查不同软件的对焦点位置。这里提供 11 份完整的公开 NEF、287 条焦点记录对应的离线叠加页，以及一个只用 Python 标准库的校验程序。
 
 [下载完整测试集](https://github.com/cssn12333/NikonZ-AF-Samples/archive/refs/heads/main.zip) · [仅下载离线交互页](https://raw.githubusercontent.com/cssn12333/NikonZ-AF-Samples/main/overlay/index.html) · [原片清单](manifest.csv) · [坐标明细与计算方法](https://github.com/cssn12333/NikonZ-AF-Lab/tree/main/research/z5ii)
@@ -32,4 +34,19 @@
 
 - **原始 NEF 和来自照片的缩略图**　来源为 [raw.pixls.us](https://raw.pixls.us/) 的 [公开目录](https://raw.pixls.us/json/getrepository.php?set=all)。逐份记录标注 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。[manifest.csv](manifest.csv) 给出每份原片的来源链接和库方哈希。文件按样本编号命名，字节保持原样。
 - **元数据范围**　完整 NEF 保留来源文件中的拍摄时间、机身及镜头序列号等原始字段。只需要查看坐标时，可单独使用离线叠加页。页面内的缩略图已经重新编码，不包含原片 EXIF。
-- CC0 标注针对来源照片。校验程序、网页逻辑和研究文字未另行指定统一许可。项目与尼康及各软件作者没有隶属关系。
+
+## 许可与引用
+
+|取用的材料|适用范围|
+|---|---|
+|`nef/` 中的 11 份原片、`overlay/index.html` 中由这些照片生成的缩略图|来源照片沿用 [CC0 1.0](LICENSE)。可直接用于测试、研究、修改与再分发。署名属于自愿致谢，建议保留 [raw.pixls.us](https://raw.pixls.us/) 和样本编号以便核验。镜像维护者没有声称拥有原片著作权。|
+|`verify.py` 和 `overlay/index.html` 的原创页面代码、样式及脚本|© 2026 cssn12333，采用 [MIT](LICENSES/MIT.txt)。分发代码副本或实质部分时保留版权声明和许可声明。|
+|原创说明、图注、清单编排和嵌入的原创坐标汇编|© 2026 cssn12333，采用 [CC BY 4.0](LICENSES/CC-BY-4.0.txt)。分享时请保留署名和许可信息、提供来源与许可链接，并标明修改。单纯事实、来源照片和原始元数据的原有权利状态不变。|
+
+完整转发离线页时，可同时附上本说明和 [LICENSES](LICENSES) 中的许可文本。只使用原片时，无需为页面代码或说明文字署名。CC0 不处理第三方的隐私权、商标权等其他权利。
+
+**引用示例**（引用样本清单时）
+
+> © 2026 cssn12333，[NikonZ-AF-Samples 样本清单](https://github.com/cssn12333/NikonZ-AF-Samples/blob/main/manifest.csv)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。照片来源为 [raw.pixls.us](https://raw.pixls.us/)，[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。
+
+Photos and their embedded thumbnails retain [CC0 1.0](LICENSE). Original software is [MIT](LICENSES/MIT.txt). Original documentation and compilation contributions are [CC BY 4.0](LICENSES/CC-BY-4.0.txt). The repository citation identifies the collection maintainer, not the photographer.

@@ -2,6 +2,11 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/LICENSE
+!/CITATION.cff
+!/LICENSES/
+!/LICENSES/MIT.txt
+!/LICENSES/CC-BY-4.0.txt
 !/manifest.csv
 !/SHA256SUMS.txt
 !/verify.py
